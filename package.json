@@ -1,0 +1,139 @@
+export interface Job {
+  id: string;
+  title: string;
+  company: string;
+  location: string;
+  type: "Full-Time" | "Contract" | "Part-Time";
+  category: string;
+  salary: string;
+  posted: string;
+  description: string;
+  requirements: string[];
+  logo: string;
+}
+
+export const jobs: Job[] = [
+  {
+    id: "1",
+    title: "Drilling Engineer",
+    company: "Suncor Energy",
+    location: "Fort McMurray, AB",
+    type: "Full-Time",
+    category: "Engineering",
+    salary: "$120,000 – $160,000",
+    posted: "2 days ago",
+    description:
+      "Lead drilling operations for oil sands projects. Responsible for well design, cost estimation, and real-time drilling optimization across multiple active rigs.",
+    requirements: [
+      "P.Eng. designation or equivalent",
+      "5+ years drilling experience",
+      "Oil sands experience preferred",
+      "Strong knowledge of directional drilling",
+    ],
+    logo: "SE",
+  },
+  {
+    id: "2",
+    title: "Field Operator",
+    company: "Cenovus Energy",
+    location: "Cold Lake, AB",
+    type: "Full-Time",
+    category: "Operations",
+    salary: "$85,000 – $110,000",
+    posted: "1 day ago",
+    description:
+      "Monitor and operate SAGD production facilities. Perform routine inspections, equipment checks, and respond to alarms and process upsets.",
+    requirements: [
+      "Power Engineering certificate (4th class minimum)",
+      "SAGD or heavy oil experience",
+      "Rotating shift availability",
+      "Safety-first mindset",
+    ],
+    logo: "CV",
+  },
+  {
+    id: "3",
+    title: "Petroleum Geologist",
+    company: "Canadian Natural Resources",
+    location: "Calgary, AB",
+    type: "Full-Time",
+    category: "Geoscience",
+    salary: "$130,000 – $175,000",
+    posted: "5 days ago",
+    description:
+      "Evaluate subsurface geology for exploration and development opportunities. Integrate seismic, well log, and core data to build geological models.",
+    requirements: [
+      "M.Sc. or Ph.D. in Geology or Geophysics",
+      "7+ years industry experience",
+      "Proficiency in Petrel or similar software",
+      "Western Canadian Sedimentary Basin experience",
+    ],
+    logo: "CN",
+  },
+  {
+    id: "4",
+    title: "HSE Advisor",
+    company: "Imperial Oil",
+    location: "Edmonton, AB",
+    type: "Full-Time",
+    category: "Health & Safety",
+    salary: "$95,000 – $125,000",
+    posted: "3 days ago",
+    description:
+      "Provide health, safety, and environment advisory services to field operations. Conduct audits, develop safety programs, and ensure regulatory compliance.",
+    requirements: [
+      "CRSP or NCSO designation",
+      "5+ years HSE experience in oil & gas",
+      "Knowledge of Alberta OHS legislation",
+      "Incident investigation experience",
+    ],
+    logo: "IO",
+  },
+  {
+    id: "5",
+    title: "Pipeline Integrity Technician",
+    company: "TC Energy",
+    location: "Red Deer, AB",
+    type: "Contract",
+    category: "Integrity",
+    salary: "$75/hr – $95/hr",
+    posted: "1 week ago",
+    description:
+      "Perform inline inspection data analysis, fitness-for-service assessments, and corrosion management on natural gas transmission pipelines.",
+    requirements: [
+      "NACE certification (CIP or CP)",
+      "ILI data analysis experience",
+      "Knowledge of CSA Z662",
+      "Valid driver's license",
+    ],
+    logo: "TC",
+  },
+  {
+    id: "6",
+    title: "Process Engineer",
+    company: "Pembina Pipeline",
+    location: "Calgary, AB",
+    type: "Full-Time",
+    category: "Engineering",
+    salary: "$110,000 – $145,000",
+    posted: "4 days ago",
+    description:
+      "Support gas processing and fractionation facility operations. Lead process optimization, troubleshooting, and capital project development.",
+    requirements: [
+      "P.Eng. in Chemical Engineering",
+      "3+ years process engineering",
+      "Experience with gas plants or fractionators",
+      "Proficiency in HYSYS or ProMax",
+    ],
+    logo: "PP",
+  },
+];
+
+export const categories = [
+  "All",
+  "Engineering",
+  "Operations",
+  "Geoscience",
+  "Health & Safety",
+  "Integrity",
+];

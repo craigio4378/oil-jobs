@@ -1,0 +1,14 @@
+import { jobs, categories } from "@/lib/jobs";
+import Header from "@/components/Header";
+import JobBoard from "@/components/JobBoard";
+import Footer from "@/components/Footer";
+
+export default function Home() {
+  return (
+    <main>
+      <Header />
+      <JobBoard jobs={jobs} categories={categories} />
+      <Footer />
+    </main>
+  );
+}
